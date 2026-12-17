@@ -19,7 +19,7 @@ Accident handling depends on an assessor travelling to the scene, taking picture
 
 Advanced Software Engineering (CS411) course project, Bachelor of Computer Science, King Faisal University (2026).
 
-Team: Hissah Almuhaysh, Latifah Alhafith, Rana Althafar and Ftoon Althafar.
+Team of 4 
 
 **Latifah Alhafith** defined the functional and non-functional requirements, designed the system architecture and interaction models, created UML diagrams (context and sequence diagrams), and contributed to the planning and writing of the technical report.
 
