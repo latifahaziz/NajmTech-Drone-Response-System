@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/najmtech_logo.png" alt="NajmTech logo" width="220"></p>
+
 # NajmTech: Drone-Assisted Accident Response System
 
 NajmTech is a software engineering design for modernising traffic accident handling in Saudi Arabia. When an accident is reported, the system dispatches a drone to the scene to capture images in real time, so that the accident can be documented without waiting for an assessor and emergency responders can reach the scene faster. Motorists can request a drone, follow its status, view their incident history and communicate through the application.
@@ -19,7 +21,7 @@ Accident handling depends on an assessor travelling to the scene, taking picture
 
 Advanced Software Engineering (CS411) course project, Bachelor of Computer Science, King Faisal University (2026).
 
-Team of 4 
+Team of four.
 
 **Latifah Alhafith** defined the functional and non-functional requirements, designed the system architecture and interaction models, created UML diagrams (context and sequence diagrams), and contributed to the planning and writing of the technical report.
 
