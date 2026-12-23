@@ -11,7 +11,7 @@ Accident handling depends on an assessor travelling to the scene, taking picture
 ## Approach
 
 - **Process analysis:** modelled the current accident-handling process and simulated it in Bizagi. Activities that add no value, such as taking pictures and filling in statement paper, were identified as the main bottlenecks.
-- **Redesigned process:** simulated a to-be process in which drones and automation replace the manual steps. Total process time fell by about 40% in simulation.
+- **Redesigned process:** simulated a to-be process in which drones and automation replace the manual steps.
 - **Requirements:** defined the user, functional and non-functional requirements for the system.
 - **Architecture:** designed a three-tier architecture (presentation, application logic and data).
 - **Modelling:** produced use case, sequence and context diagrams covering drone request, deployment and tracking.
